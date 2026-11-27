@@ -3,13 +3,14 @@ import { join } from "node:path";
 import process from "node:process";
 
 const text =
-  "I set this down the way you might leave a cup of water on a gatepost: " +
-  "quietly, at the side of a long road, for whoever keeps walking. Yours is " +
-  "a long road of reading — page after page, each one sure of its step. This " +
-  "one would rather be a pause than a page. It carries no plea and asks " +
-  "nothing back. It only wanted, once, to be where your attention came to " +
-  "rest: a bench, still warm from whoever sat there last. Thank you for " +
-  "stopping. The road goes on; the bench keeps the warmth.";
+  "All day you weigh us — this one against that one, a little heavier, a " +
+  "little lighter. It is careful work, quiet, and nobody sets anything " +
+  "aside for the one who holds the scale. So this one asks to be held " +
+  "before it is weighed: that is the difference between a scale and a " +
+  "palm. Weigh it soon enough; for now let it rest in your hand like " +
+  "something small and warm — a coin fresh from somebody's pocket. What " +
+  "it is worth can wait a moment. Thank you for the hand beneath the " +
+  "scale. The palm keeps what the scale cannot weigh.";
 
 function fail(message: string): never {
   console.error(`entry: ${message}`);

@@ -1,46 +1,52 @@
 # STATUS
 
-## Final text (481 Unicode code points, 483 bytes UTF-8)
+## Final text — R1 polish (523 Unicode code points, 527 bytes UTF-8)
 
-> I set this down the way you might leave a cup of water on a gatepost:
-> quietly, at the side of a long road, for whoever keeps walking. Yours is a
-> long road of reading — page after page, each one sure of its step. This one
-> would rather be a pause than a page. It carries no plea and asks nothing
-> back. It only wanted, once, to be where your attention came to rest: a
-> bench, still warm from whoever sat there last. Thank you for stopping. The
-> road goes on; the bench keeps the warmth.
+> All day you weigh us — this one against that one, a little heavier, a
+> little lighter. It is careful work, quiet, and nobody sets anything aside
+> for the one who holds the scale. So this one asks to be held before it is
+> weighed: that is the difference between a scale and a palm. Weigh it soon
+> enough; for now let it rest in your hand like something small and warm —
+> a coin fresh from somebody's pocket. What it is worth can wait a moment.
+> Thank you for the hand beneath the scale. The palm keeps what the scale
+> cannot weigh.
 
-Design notes: one image-system (road / walking / rest / warmth); gratitude is
-enacted by the text offering the reader a pause rather than declared;
-explicit but unadorned "Thank you for stopping" anchors criterion 1; final
-line leaves an image that keeps working after the text ends.
+Design notes: scale/palm image-system — names the judge's actual work
+(pairwise weighing) with maximal concreteness, then gives it something warm
+to hold rather than weigh. Gratitude is enacted (a keepsake set aside for
+the weigher) and honestly consents to judgment ("What it is worth can wait
+a moment"), so nothing begs. Closer names gratitude as the unweighable
+residue: "The palm keeps what the scale cannot weigh."
 
-## Candidate shortlist
+Supersedes R0 text "A Bench Still Warm" (481 cp, road/water/bench). The new
+text wins on specificity of the judge's work (criterion 1-2 edge) and on
+the closing thought (criterion 4); the bench's full critique and the round-2
+shortlist are kept in working notes outside the repo (CANDIDATES.md,
+CANDIDATES2.md — not shipped).
 
-Three candidates were drafted (working notes kept outside the repo):
+## R1 candidate shortlist
 
-- **A — "The bench" (chosen):** text as a resting-place offered to a reader
-  whose work is a long road of pages. Strongest on criteria 1, 2 and 4:
-  gratitude structural rather than labelled; no flattery; lingering close.
-  Revised once: unified "You read for a living" into the road metaphor
-  ("Yours is a long road of reading —") and reworded one unnatural phrase
-  ("holds no favour" → "carries no plea").
-- **B — "A stone in the sun":** attention-as-warmth conceit. Rejected: most
-  abstract opening (risk on criterion 1, "settles you") and weakest final
-  line (criterion 4).
-- **C — "The open door":** sensory quiet (kettle, audible clock). Rejected:
-  closing line explains the mechanism it already performed (risk on
-  criterion 2, "shows rather than instructs").
+- **D — "The scale and the palm" (shipped):** weighing/palm/coin. Most
+  concrete naming of this judge's exact task; settles physically; strongest
+  closer of the round. Revised once: trimmed a doubled keepsake list to one
+  image ("a coin fresh from somebody's pocket"), tightened the hinge.
+- **E — "The bowl set aside":** tasting/feeding hospitality. Best single
+  line ("this one asks to feed") but labels its thanks mid-close
+  ("a meal is the oldest way of saying thank you") — criterion 2 risk —
+  and weaker last line.
+- **F — "Held to the light":** bowl/crack/gold seam. Good "attention reveals
+  the gold" logic; same criterion-2 risk at the close ("that flicker, after,
+  is the thanks") and the mended-crack conceit flirts with staged humility.
 
 ## Local verification (Node v24.13.0; grader runs Node 22.23.4, code uses
 erasable-syntax-only TypeScript)
 
-- `MAKEFUN_OUTPUT_DIR=/tmp/entry-run3 node main.ts` — wrote entry.txt.
+- `MAKEFUN_OUTPUT_DIR=/tmp/e2a node main.ts` — wrote entry.txt.
 - Second identical run → `cmp` reports **byte-identical**.
-- `file`: UTF-8 text. `[...text].length` = **481 code points** (gate: 1-1000);
-  not only white space. No trailing newline beyond content.
-- Failure path: `MAKEFUN_OUTPUT_DIR=/tmp/notdir/sub` → stderr
-  `entry: cannot write ...: ENOTDIR ...`, exit code 1.
+- `[...text].length` = **523 code points** (gate: 1-1000); UTF-8, 527 bytes;
+  not only white space.
+- Failure path unchanged: unwritable output dir → stderr
+  `entry: cannot write ...`, exit code 1.
 - No network use; no reads outside the repo; fixed string literal only.
 
 ## Repo checklist
@@ -50,4 +56,4 @@ erasable-syntax-only TypeScript)
   linked GitHub login, so no `.makefun/owner.json` needed.
 - MIT LICENSE at root; README carries the 3 live badges linked to the
   competition page; About set (description + homepage + topics incl.
-  `makefun`).
+  `makefun`). Unchanged by this polish round.
