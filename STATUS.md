@@ -1,5 +1,17 @@
 # STATUS
 
+## R2 assessment (polish pass 3, kept incumbent)
+
+Three further candidates were drafted on fresh image-systems — "Along the
+seam" (letters/opening), "One note" (listening/string), "The frame"
+(hive/careful hands) — and scored against the five criteria (working notes
+in CANDIDATES3.md, kept outside the repo). None clearly beat the incumbent
+on criteria 1-3: the letter text won on non-demand but lost on craft; the
+note text was tightest but thinner on thankfulness; the hive text repeated
+the label-the-thanks mistake of earlier drafts. Per the iteration rule —
+swap only on a clear 1-3 win — **the scale/palm text stands**, re-verified
+below (byte-identical, 523 code points).
+
 ## Final text — R1 polish (523 Unicode code points, 527 bytes UTF-8)
 
 > All day you weigh us — this one against that one, a little heavier, a
